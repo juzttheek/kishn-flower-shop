@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kishn - Premium flower shop offering beautiful bouquets, arrangements, and floral gifts for every occasion. Fresh flowers delivered to your door.">
+    <title>Kishn — Fresh Flowers &amp; Bouquets | Flower Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="header__logo" id="logo">
+                <i class="fa-solid fa-seedling"></i> Kishn
+            </a>
+            <nav class="header__nav" id="main-nav">
+                <ul class="header__menu">
+                    <li><a href="#home" class="header__link active">Home</a></li>
+                    <li><a href="#new-products" class="header__link">Shop</a></li>
+                    <li><a href="#featured" class="header__link">Featured</a></li>
+                    <li><a href="#experts" class="header__link">Experts</a></li>
+                    <li><a href="#blog" class="header__link">Blog</a></li>
+                    <li><a href="#contact" class="header__link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="header__icon-btn" id="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="header__icon-btn" id="cart-btn" aria-label="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="header__cart-count">3</span>
+                </button>
+                <button class="header__hamburger" id="hamburger-btn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero__bg">
+            <img src="images/hero-flowers.png" alt="Beautiful pink tulips and Easter eggs" class="hero__bg-img">
+        </div>
+        <div class="container hero__content">
+            <p class="hero__subtitle">Fresh Flowers, Delivered with Love</p>
+            <h1 class="hero__title">HAPPY MOTHER'S DAY!</h1>
+            <p class="hero__desc">Make her day bloom with our hand-picked bouquets and floral arrangements.</p>
+            <a href="#new-products" class="btn btn--primary" id="hero-cta">Shop the Collection</a>
+        </div>
+    </section>
+
+    <section class="section products" id="new-products">
+        <div class="container">
+            <h2 class="section__title">New Products</h2>
+            <p class="section__subtitle">Explore our freshest arrivals — hand-selected daily for beauty and fragrance.</p>
+            <div class="products__grid products__grid--4">
+                <div class="product-card" id="product-1">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-carnations.png" alt="Pink Carnation Bouquet" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <span class="product-card__badge">New</span>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Pink Carnation Bouquet</h3>
+                        <p class="product-card__price">$45.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="product-2">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-peony.png" alt="Blush Peony" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Blush Peony</h3>
+                        <p class="product-card__price">$32.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="product-3">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-yellow.png" alt="Sunshine Daisies" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Sunshine Daisies</h3>
+                        <p class="product-card__price">$28.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="product-4">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-purple.png" alt="Violet Dreams" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Violet Dreams</h3>
+                        <p class="product-card__price">$38.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-banner" id="promo-banner">
+        <div class="container promo-banner__inner">
+            <div class="promo-banner__image">
+                <img src="images/flower-arrangement.png" alt="Beautiful flower arrangement" loading="lazy">
+            </div>
+            <div class="promo-banner__content">
+                <span class="promo-banner__tag">Limited Offer</span>
+                <h2 class="promo-banner__title">Surprise Your Loved Ones &amp; Arrange a Bunch for Her</h2>
+                <p class="promo-banner__text">Handcrafted bouquets made with love — perfect for birthdays, anniversaries, or just because. Enjoy free delivery on orders over $50.</p>
+                <a href="#" class="btn btn--primary" id="promo-cta">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section featured" id="featured">
+        <div class="container">
+            <h2 class="section__title">Featured Items</h2>
+            <p class="section__subtitle">Our most loved arrangements — curated by our expert florists for every occasion.</p>
+            <div class="products__grid products__grid--4">
+                <div class="product-card" id="featured-1">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-rose.png" alt="Classic Rose" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <span class="product-card__badge product-card__badge--hot">Hot</span>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Classic Rose</h3>
+                        <p class="product-card__price">$25.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-2">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-peony.png" alt="Garden Peony" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Garden Peony</h3>
+                        <p class="product-card__price">$35.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-3">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-lily.png" alt="White Lily" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">White Lily</h3>
+                        <p class="product-card__price">$29.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-4">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-orchid.png" alt="Orchid Elegance" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Orchid Elegance</h3>
+                        <p class="product-card__price">$52.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-5">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-carnations.png" alt="Carnation Bliss" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Carnation Bliss</h3>
+                        <p class="product-card__price">$40.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-6">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-purple.png" alt="Lavender Haze" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Lavender Haze</h3>
+                        <p class="product-card__price">$36.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-7">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-rose.png" alt="Blush Petal" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Blush Petal</h3>
+                        <p class="product-card__price">$22.00</p>
+                    </div>
+                </div>
+                <div class="product-card" id="featured-8">
+                    <div class="product-card__img-wrap">
+                        <img src="images/flower-tulip.png" alt="Tulip Wrap" class="product-card__img" loading="lazy">
+                        <div class="product-card__overlay">
+                            <button class="product-card__action" aria-label="Add to cart"><i class="fa-solid fa-bag-shopping"></i></button>
+                            <button class="product-card__action" aria-label="Quick view"><i class="fa-solid fa-eye"></i></button>
+                            <button class="product-card__action" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Tulip Wrap</h3>
+                        <p class="product-card__price">$30.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-banner" id="testimonial">
+        <div class="container testimonial-banner__inner">
+            <blockquote class="testimonial-banner__quote">
+                <p>&ldquo;Flowers are the music of the ground, from earth's lips spoken without sound.&rdquo;</p>
+                <cite>— Edwin Curran</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <section class="section experts" id="experts">
+        <div class="container">
+            <h2 class="section__title">Flower Experts</h2>
+            <p class="section__subtitle">Meet the talented florists who craft every bouquet with passion and precision.</p>
+            <div class="experts__grid">
+                <div class="expert-card" id="expert-1">
+                    <div class="expert-card__img-wrap">
+                        <img src="images/expert-1.png" alt="Sophia Laurent" class="expert-card__img" loading="lazy">
+                    </div>
+                    <h3 class="expert-card__name">Sophia Laurent</h3>
+                    <p class="expert-card__role">Lead Florist</p>
+                    <div class="expert-card__socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="expert-card" id="expert-2">
+                    <div class="expert-card__img-wrap">
+                        <img src="images/expert-2.png" alt="Emma Rosewood" class="expert-card__img" loading="lazy">
+                    </div>
+                    <h3 class="expert-card__name">Emma Rosewood</h3>
+                    <p class="expert-card__role">Creative Director</p>
+                    <div class="expert-card__socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="expert-card" id="expert-3">
+                    <div class="expert-card__img-wrap">
+                        <img src="images/expert-3.png" alt="Olivia Bloom" class="expert-card__img" loading="lazy">
+                    </div>
+                    <h3 class="expert-card__name">Olivia Bloom</h3>
+                    <p class="expert-card__role">Senior Stylist</p>
+                    <div class="expert-card__socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section blog" id="blog">
+        <div class="container">
+            <h2 class="section__title">From Our Blog</h2>
+            <p class="section__subtitle">Tips, stories, and inspiration from the world of flowers.</p>
+            <div class="blog__grid">
+                <article class="blog-card" id="blog-1">
+                    <div class="blog-card__img-wrap">
+                        <img src="images/blog-tulips.png" alt="Spring tulips care guide" class="blog-card__img" loading="lazy">
+                    </div>
+                    <div class="blog-card__body">
+                        <span class="blog-card__date">May 12, 2026</span>
+                        <h3 class="blog-card__title">Fresh Tulips: A Spring Care Guide</h3>
+                        <p class="blog-card__excerpt">Learn how to keep your tulips vibrant and fresh throughout the season with our expert tips...</p>
+                        <a href="#" class="blog-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card" id="blog-2">
+                    <div class="blog-card__img-wrap">
+                        <img src="images/blog-wedding.png" alt="Wedding floral trends" class="blog-card__img" loading="lazy">
+                    </div>
+                    <div class="blog-card__body">
+                        <span class="blog-card__date">April 28, 2026</span>
+                        <h3 class="blog-card__title">Wedding Florals: Trends for 2026</h3>
+                        <p class="blog-card__excerpt">Discover the hottest wedding flower trends from romantic pastels to bold tropical arrangements...</p>
+                        <a href="#" class="blog-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card" id="blog-3">
+                    <div class="blog-card__img-wrap">
+                        <img src="images/blog-garden.png" alt="Home garden flowers" class="blog-card__img" loading="lazy">
+                    </div>
+                    <div class="blog-card__body">
+                        <span class="blog-card__date">April 15, 2026</span>
+                        <h3 class="blog-card__title">Growing a Stunning Home Garden</h3>
+                        <p class="blog-card__excerpt">Transform your backyard into a blooming paradise with these easy-to-follow gardening tips...</p>
+                        <a href="#" class="blog-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter" id="contact">
+        <div class="container newsletter__inner">
+            <h2 class="newsletter__title">Join The Colorful Bunch!</h2>
+            <p class="newsletter__text">Subscribe to our newsletter for exclusive deals, seasonal tips, and fresh inspiration delivered to your inbox.</p>
+            <form class="newsletter__form" id="newsletter-form">
+                <input type="email" class="newsletter__input" id="newsletter-email" placeholder="Enter your email address" required aria-label="Email address">
+                <button type="submit" class="btn btn--primary newsletter__btn" id="newsletter-submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <a href="#" class="footer__logo"><i class="fa-solid fa-seedling"></i> Kishn</a>
+                <p class="footer__desc">Bringing nature's beauty to your doorstep since 2018. Handcrafted bouquets made with love.</p>
+                <div class="footer__socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Quick Links</h4>
+                <ul class="footer__links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#new-products">Shop</a></li>
+                    <li><a href="#featured">Featured</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Customer Care</h4>
+                <ul class="footer__links">
+                    <li><a href="#">Delivery Info</a></li>
+                    <li><a href="#">Returns &amp; Refunds</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Get In Touch</h4>
+                <ul class="footer__contact">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Blossom Lane, New York</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@kishn.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 Kishn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
